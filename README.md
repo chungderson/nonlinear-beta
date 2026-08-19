@@ -1,3 +1,5 @@
+
+
 # Nonlinear Beta: CAPM is Lying to You About Risk
 
 This repository implements a comprehensive analysis of nonlinear beta relationships in stock returns, challenging the traditional CAPM assumption that stocks have constant sensitivity to market movements regardless of market direction.
@@ -181,6 +183,7 @@ Traditional CAPM assumes that a stock's beta (sensitivity to market movements) i
 - **`sp500_optimized_analysis.py`**: Main analysis script with rate limiting and progress tracking
 - **`sp500_wikipedia_scraper.py`**: Scrapes official S&P 500 list from Wikipedia
 - **`regenerate_charts_only.py`**: Regenerates visualizations with improved readability
+- **`econometric_analysis.py`**: Runs econometric significance tests on the saved beta results
 
 ## Installation & Usage
 
